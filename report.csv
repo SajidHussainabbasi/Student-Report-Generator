@@ -1,0 +1,9 @@
+"ID","Name","Subject","Grade"
+"1","Alice","Math","85.50"
+"2","Alice","Science","90.00"
+"3","Bob","Math","78.00"
+"4","Bob","History","82.50"
+
+"Student","Average Grade"
+"Bob","80.25"
+"Alice","87.75"
